@@ -4,20 +4,16 @@
     "subtitle": "Beetle noise",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_01"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_02"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_03"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_ambient_04"
       }
     ]
   },
@@ -26,8 +22,7 @@
     "subtitle": "Beetle attack",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_attack_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_attack_01"
       }
     ]
   },
@@ -36,8 +31,7 @@
     "subtitle": "Beetle dies",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_death_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_death_01"
       }
     ]
   },
@@ -46,24 +40,19 @@
     "subtitle": "Beetle hurts",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_impact_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_impact_01"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_impact_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_impact_02"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_impact_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_impact_03"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_impact_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_impact_04"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_impact_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_impact_05"
       }
     ]
   },
@@ -72,28 +61,22 @@
     "subtitle": "Beetle hurts",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_01"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_02"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_03"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_04"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_05"
       },
       {
-        "name": "riskofrain_mobs:entity/beetle/beetle_step_06",
-        "stream": true
+        "name": "riskofrain_mobs:entity/beetle/beetle_step_06"
       }
     ]
   },
@@ -102,16 +85,13 @@
     "subtitle": "Drone breaks",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/drone/drone_breaks_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_breaks_01"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_breaks_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_breaks_02"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_breaks_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_breaks_03"
       }
     ]
   },
@@ -120,8 +100,7 @@
     "subtitle": "Drone shuts down",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/drone/drone_death_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_death_01"
       }
     ]
   },
@@ -130,8 +109,7 @@
     "subtitle": "Drone flying",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/drone/drone_flying_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_flying_01"
       }
     ]
   },
@@ -140,8 +118,7 @@
     "subtitle": "Drone turns on",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/drone/drone_repair_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_repair_01"
       }
     ]
   },
@@ -150,28 +127,22 @@
     "subtitle": "Bullet shoots",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_01"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_02"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_03"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_04"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_05"
       },
       {
-        "name": "riskofrain_mobs:entity/drone/drone_attack_06",
-        "stream": true
+        "name": "riskofrain_mobs:entity/drone/drone_attack_06"
       }
     ]
   },
@@ -180,32 +151,25 @@
     "subtitle": "Lemurian hisses",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_03"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_04"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_05"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_06",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_06"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_07",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_ambient_07"
       }
     ]
   },
@@ -214,20 +178,16 @@
     "subtitle": "Lemurian attacks",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_03"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_attack_04"
       }
     ]
   },
@@ -236,16 +196,13 @@
     "subtitle": "Lemurian spits fireball",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_fireball_03"
       }
     ]
   },
@@ -254,20 +211,16 @@
     "subtitle": "Lemurian dies",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_03"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_death_04"
       }
     ]
   },
@@ -276,20 +229,16 @@
     "subtitle": "Lemurian hurts",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_03"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_hurt_04"
       }
     ]
   },
@@ -298,20 +247,16 @@
     "subtitle": "Lemurian steps",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_01"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_02"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_03"
       },
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_step_04"
       }
     ]
   },
@@ -320,8 +265,7 @@
     "subtitle": "Lemurian spawns",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/lemurian/lemurian_spawn_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/lemurian/lemurian_spawn_01"
       }
     ]
   },
@@ -330,12 +274,10 @@
     "subtitle": "Stone Golem claps",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_clap_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_clap_01"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_clap_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_clap_02"
       }
     ]
   },
@@ -344,8 +286,7 @@
     "subtitle": "Stone Golem breaks",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_death",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_death"
       }
     ]
   },
@@ -354,16 +295,13 @@
     "subtitle": "Stone Golem dies",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_01"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_02"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_growl_03"
       }
     ]
   },
@@ -372,36 +310,28 @@
     "subtitle": "Stone Golem hurts",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_01"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_02"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_03"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_04"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_05"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_06",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_06"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_07",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_07"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_08",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_hurt_08"
       }
     ]
   },
@@ -410,8 +340,7 @@
     "subtitle": "Stone Golem charging laser",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_laser_charge",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_laser_charge"
       }
     ]
   },
@@ -420,8 +349,7 @@
     "subtitle": "Stone Golem shooting laser",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_laser_fire",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_laser_fire"
       }
     ]
   },
@@ -430,16 +358,13 @@
     "subtitle": "Stone Golem spawns",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_01"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_02"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_spawn_03"
       }
     ]
   },
@@ -448,20 +373,16 @@
     "subtitle": "Stone Golem steps",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_01"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_02"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_03"
       },
       {
-        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/stone_golem/stone_golem_step_04"
       }
     ]
   },
@@ -470,20 +391,16 @@
     "subtitle": "Wisp energy",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_03"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_ambient_04"
       }
     ]
   },
@@ -492,16 +409,13 @@
     "subtitle": "Wisp charging attack",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_charge_03"
       }
     ]
   },
@@ -510,16 +424,13 @@
     "subtitle": "Wisp fires attack",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_attack_fire_03"
       }
     ]
   },
@@ -528,8 +439,7 @@
     "subtitle": "Wisp dies",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_death_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_death_01"
       }
     ]
   },
@@ -538,28 +448,22 @@
     "subtitle": "Wisp impact",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_03"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_04"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_05"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_impact_06",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_impact_06"
       }
     ]
   },
@@ -568,24 +472,19 @@
     "subtitle": "Wisp flying",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_03"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_04"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_05",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_active_loop_05"
       }
     ]
   },
@@ -594,20 +493,16 @@
     "subtitle": "Wisp spawns",
     "sounds": [
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_01",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_01"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_02",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_02"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_03",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_03"
       },
       {
-        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_04",
-        "stream": true
+        "name": "riskofrain_mobs:entity/wisp/wisp_spawn_04"
       }
     ]
   },
@@ -616,8 +511,7 @@
     "subtitle": "Advancement",
     "sounds": [
       {
-        "name": "riskofrain_mobs:event/advancement_01",
-        "stream": true
+        "name": "riskofrain_mobs:event/advancement_01"
       }
     ]
   },
@@ -626,24 +520,19 @@
     "subtitle": "Chat message",
     "sounds": [
       {
-        "name": "riskofrain_mobs:event/chat_message_01",
-        "stream": true
+        "name": "riskofrain_mobs:event/chat_message_01"
       },
       {
-        "name": "riskofrain_mobs:event/chat_message_02",
-        "stream": true
+        "name": "riskofrain_mobs:event/chat_message_02"
       },
       {
-        "name": "riskofrain_mobs:event/chat_message_03",
-        "stream": true
+        "name": "riskofrain_mobs:event/chat_message_03"
       },
       {
-        "name": "riskofrain_mobs:event/chat_message_04",
-        "stream": true
+        "name": "riskofrain_mobs:event/chat_message_04"
       },
       {
-        "name": "riskofrain_mobs:event/chat_message_05",
-        "stream": true
+        "name": "riskofrain_mobs:event/chat_message_05"
       }
     ]
   },
@@ -652,8 +541,7 @@
     "subtitle": "Difficulty change",
     "sounds": [
       {
-        "name": "riskofrain_mobs:event/difficulty_change_01",
-        "stream": true
+        "name": "riskofrain_mobs:event/difficulty_change_01"
       }
     ]
   },
@@ -662,8 +550,7 @@
     "subtitle": "Level up",
     "sounds": [
       {
-        "name": "riskofrain_mobs:event/level_up_01",
-        "stream": true
+        "name": "riskofrain_mobs:event/level_up_01"
       }
     ]
   },
@@ -672,8 +559,7 @@
     "subtitle": "Player dies",
     "sounds": [
       {
-        "name": "riskofrain_mobs:event/player_death_01",
-        "stream": true
+        "name": "riskofrain_mobs:event/player_death_01"
       }
     ]
   },
@@ -682,20 +568,16 @@
     "subtitle": "Coin",
     "sounds": [
       {
-        "name": "riskofrain_mobs:interactive/coin_proc_01",
-        "stream": true
+        "name": "riskofrain_mobs:interactive/coin_proc_01"
       },
       {
-        "name": "riskofrain_mobs:interactive/coin_proc_02",
-        "stream": true
+        "name": "riskofrain_mobs:interactive/coin_proc_02"
       },
       {
-        "name": "riskofrain_mobs:interactive/coin_proc_03",
-        "stream": true
+        "name": "riskofrain_mobs:interactive/coin_proc_03"
       },
       {
-        "name": "riskofrain_mobs:interactive/coin_proc_04",
-        "stream": true
+        "name": "riskofrain_mobs:interactive/coin_proc_04"
       }
     ]
   },
@@ -704,8 +586,7 @@
     "subtitle": "Insufficient founds",
     "sounds": [
       {
-        "name": "riskofrain_mobs:interactive/insufficient_founds_01",
-        "stream": true
+        "name": "riskofrain_mobs:interactive/insufficient_founds_01"
       }
     ]
   }
