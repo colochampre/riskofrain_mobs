@@ -161,7 +161,7 @@ public class BeetleEntity extends Monster {
   public boolean isInMeleeReach(LivingEntity target) {
     double reachSqr = this.getBbWidth() * 2.0F * this.getBbWidth() * 2.0F + target.getBbWidth();
     double reach = Math.sqrt(reachSqr) + IMPACT_REACH_MARGIN;
-    return this.getPerceivedTargetDistanceSquareForMeleeAttack(target) <= reach * reach;
+    return this.distanceToSqr(target) <= reach * reach;
   }
 
   public float getAttackDamage() {

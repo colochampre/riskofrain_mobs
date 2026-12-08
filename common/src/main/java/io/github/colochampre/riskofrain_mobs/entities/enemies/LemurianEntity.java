@@ -197,7 +197,7 @@ public class LemurianEntity extends Monster {
 
   public boolean isInMeleeReach(LivingEntity target) {
     double reach = Math.sqrt(this.getAttackReachSqr(target)) + IMPACT_REACH_MARGIN;
-    return this.getPerceivedTargetDistanceSquareForMeleeAttack(target) <= reach * reach;
+    return this.distanceToSqr(target) <= reach * reach;
   }
 
   @Nullable
