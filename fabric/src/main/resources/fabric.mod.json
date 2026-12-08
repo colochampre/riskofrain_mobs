@@ -36,5 +36,8 @@
     "architectury": ">=11.1.17 <12",
     "cloth-config": ">=13.0.138 <14",
     "fabric-api": "*"
+  },
+  "suggests": {
+    "riskofrain_items": ">=2.1.0"
   }
 }
