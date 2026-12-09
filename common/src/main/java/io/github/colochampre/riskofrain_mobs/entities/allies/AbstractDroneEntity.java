@@ -3,6 +3,7 @@ package io.github.colochampre.riskofrain_mobs.entities.allies;
 import com.google.common.collect.Sets;
 import io.github.colochampre.riskofrain_mobs.entities.goals.DroneFollowOwnerGoal;
 import io.github.colochampre.riskofrain_mobs.registry.RoRSounds;
+import io.github.colochampre.riskofrain_mobs.compat.ItemsCompat;
 import io.github.colochampre.riskofrain_mobs.utils.EntityUtils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -488,6 +489,7 @@ public abstract class AbstractDroneEntity extends TamableAnimal {
 
   // Back to the untamed, for-sale state, with nothing left over from the fight or the previous owner
   private void breakDown() {
+    ItemsCompat.dropCarriedItems(this);
     this.setTame(false);
     this.setOwnerUUID(null);
     this.setOrderedToSit(false);

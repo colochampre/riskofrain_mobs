@@ -84,5 +84,10 @@
   "text.autoconfig.riskofrain_mobs.option.SOUNDS.CHAT_MESSAGE": "聊天消息",
   "text.autoconfig.riskofrain_mobs.option.SOUNDS.DIFFICULTY_UPDATE": "难度变化",
   "text.autoconfig.riskofrain_mobs.option.SOUNDS.LEVEL_UP": "等级变化",
-  "text.autoconfig.riskofrain_mobs.option.SOUNDS.PLAYER_DEATH_SOUND": "玩家死亡音效"
+  "text.autoconfig.riskofrain_mobs.option.SOUNDS.PLAYER_DEATH_SOUND": "玩家死亡音效",
+
+  "text.autoconfig.riskofrain_mobs.option.ITEM_PICKUP": "物品拾取",
+  "text.autoconfig.riskofrain_mobs.option.ITEM_PICKUP.@Tooltip": "生物通过 riskofrain_items 模组拾取雨中冒险物品并获得其效果，该模组必须已安装。没有它，这些设置不起作用。",
+  "text.autoconfig.riskofrain_mobs.option.ITEM_PICKUP.ENEMIES_CAN_PICK_UP": "敌人可拾取物品",
+  "text.autoconfig.riskofrain_mobs.option.ITEM_PICKUP.DRONES_CAN_PICK_UP": "无人机可拾取物品"
 }

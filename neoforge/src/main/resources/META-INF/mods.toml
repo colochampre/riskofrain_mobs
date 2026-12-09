@@ -40,3 +40,10 @@ config = "riskofrain_mobs.mixins.json"
     versionRange="[13.0.138,14)"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.riskofrain_mobs]]
+    modId="riskofrain_items"
+    type="optional"
+    versionRange="[2.1.0,)"
+    ordering="AFTER"
+    side="BOTH"
